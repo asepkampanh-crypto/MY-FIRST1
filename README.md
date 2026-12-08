@@ -1,2 +1,0 @@
-# MY-FIRST1
-Judi
